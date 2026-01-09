@@ -24,6 +24,6 @@ public class Programa01 {
         //Salida de datos
         System.out.println("Total compras: "+tc);
         System.out.println("Promedio compras : "+pc);
-
+        System.out.println("COMENTARIO FINAL AGREGADO ITALO ALVAREZ ");
     }//Fin del método
 }//Fin del programa
